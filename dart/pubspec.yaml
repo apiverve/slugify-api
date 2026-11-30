@@ -1,0 +1,16 @@
+name: apiverve_slugify
+description: "Slugify converts text into clean, URL-friendly slugs with custom separators and optional lowercase formatting. Pass any raw string to get back the original text and its normalized slug with accents stripped and spaces replaced."
+version: 1.2.7
+homepage: https://apiverve.com/marketplace/slugify?utm_source=dart&utm_medium=referral&utm_content=homepage
+repository: https://github.com/apiverve/slugify-api/tree/main/dart
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  http: ^1.1.0
+  http_parser: ^4.0.0
+
+dev_dependencies:
+  lints: ^3.0.0
+  test: ^1.24.0
