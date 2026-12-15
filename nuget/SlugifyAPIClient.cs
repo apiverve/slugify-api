@@ -69,7 +69,8 @@ namespace APIVerve.API.Slugify
         {
             { "text", new ValidationRule { Type = "string", Required = true } },
             { "separator", new ValidationRule { Type = "string", Required = false } },
-            { "lowercase", new ValidationRule { Type = "boolean", Required = false } }
+            { "lowercase", new ValidationRule { Type = "boolean", Required = false } },
+            { "lang", new ValidationRule { Type = "string", Required = false } }
         };
 
         /// <summary>Format validation patterns</summary>

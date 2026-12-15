@@ -1,7 +1,7 @@
 Slugify API
 ============
 
-Slugify converts text into clean, URL-friendly slugs with custom separators and optional lowercase formatting. Pass any raw string to get back the original text and its normalized slug with accents stripped and spaces replaced.
+Slugify converts text into clean, URL-friendly slugs with custom separators and optional lowercase formatting. Pass any raw string to get back the original text and its normalized slug with accents stripped, Cyrillic and Greek transliterated to Latin (Ukrainian by its official national scheme, so Київ becomes kyiv), and spaces replaced.
 
 
 [![NuGet version](https://img.shields.io/nuget/v/APIVerve.API.Slugify.svg)](https://www.nuget.org/packages/APIVerve.API.Slugify)
@@ -388,7 +388,8 @@ using (var apiClient = new SlugifyAPIClient("[YOUR_API_KEY]"))
     "slug": "hello-world-this-is-a-test-example",
     "separator": "-",
     "lowercase": true,
-    "length": 34
+    "length": 34,
+    "warning": null
   }
 }
 ```

@@ -46,6 +46,9 @@ namespace APIVerve.API.Slugify
 
         [JsonProperty("length")]
         public long? Length { get; set; }
+
+        [JsonProperty("warning")]
+        public object Warning { get; set; }
     }
 
     public partial class Premium

@@ -27,5 +27,11 @@ namespace APIVerve.API.Slugify
         /// </summary>
         [JsonProperty("lowercase")]
         public bool? Lowercase { get; set; }
+
+        /// <summary>
+        /// Language of Cyrillic text: uk applies the Ukrainian national transliteration (Щастя -> shchastia), ru keeps the Russian-style scheme. When left out, Ukrainian is detected from the letters і, ї, є and ґ
+        /// </summary>
+        [JsonProperty("lang")]
+        public string Lang { get; set; }
     }
 }
