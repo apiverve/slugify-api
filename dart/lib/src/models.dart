@@ -61,6 +61,7 @@ class SlugifyData {
   String? separator;
   bool? lowercase;
   num? length;
+  dynamic warning;
 
   SlugifyData({
     this.original,
@@ -68,6 +69,7 @@ class SlugifyData {
     this.separator,
     this.lowercase,
     this.length,
+    this.warning,
   });
 
   factory SlugifyData.fromJson(Map<String, dynamic> json) => SlugifyData(
@@ -76,6 +78,7 @@ class SlugifyData {
       separator: json['separator'],
       lowercase: json['lowercase'],
       length: json['length'],
+      warning: json['warning'],
     );
 }
 

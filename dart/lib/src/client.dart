@@ -52,6 +52,7 @@ final _formatPatterns = {
 /// * [text] (required) - The text to convert to a slug
 /// * [separator] - The separator character
 /// * [lowercase] - Convert to lowercase (default: true)
+/// * [lang] - Language of Cyrillic text: uk applies the Ukrainian national transliteration (Щастя -> shchastia), ru keeps the Russian-style scheme. When left out, Ukrainian is detected from the letters і, ї, є and ґ
 class SlugifyClient {
   final String apiKey;
   final String baseUrl;
@@ -62,6 +63,7 @@ class SlugifyClient {
     'text': ValidationRule(type: 'string', required: true),
     'separator': ValidationRule(type: 'string', required: false),
     'lowercase': ValidationRule(type: 'boolean', required: false),
+    'lang': ValidationRule(type: 'string', required: false),
   };
 
   SlugifyClient(this.apiKey, {

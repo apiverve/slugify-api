@@ -1,6 +1,6 @@
 # Slugify API - Dart/Flutter Client
 
-Slugify converts text into clean, URL-friendly slugs with custom separators and optional lowercase formatting. Pass any raw string to get back the original text and its normalized slug with accents stripped and spaces replaced.
+Slugify converts text into clean, URL-friendly slugs with custom separators and optional lowercase formatting. Pass any raw string to get back the original text and its normalized slug with accents stripped, Cyrillic and Greek transliterated to Latin (Ukrainian by its official national scheme, so Київ becomes kyiv), and spaces replaced.
 
 [![pub package](https://img.shields.io/pub/v/apiverve_slugify.svg)](https://pub.dev/packages/apiverve_slugify)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_slugify: ^1.2.7
+  apiverve_slugify: ^1.2.8
 ```
 
 Then run:
@@ -58,7 +58,8 @@ void main() async {
     "slug": "hello-world-this-is-a-test-example",
     "separator": "-",
     "lowercase": true,
-    "length": 34
+    "length": 34,
+    "warning": null
   }
 }
 ```
