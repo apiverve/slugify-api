@@ -26,7 +26,8 @@ class SlugifyAPIClient:
     VALIDATION_RULES = {
         "text": {"type": "string", "required": True},
         "separator": {"type": "string", "required": False, "default": "-"},
-        "lowercase": {"type": "boolean", "required": False, "default": True}
+        "lowercase": {"type": "boolean", "required": False, "default": True},
+        "lang": {"type": "string", "required": False}
     }
 
     # Format validation patterns

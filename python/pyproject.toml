@@ -1,10 +1,10 @@
 [project]
 name = "apiverve-slugify"
-version = "1.2.7"
+version = "1.2.8"
 authors = [
   { name="APIVerve", email="hello@apiverve.com" },
 ]
-description = "Slugify converts text into clean, URL-friendly slugs with custom separators and optional lowercase formatting. Pass any raw string to get back the original text and its normalized slug with accents stripped and spaces replaced."
+description = "Slugify converts text into clean, URL-friendly slugs with custom separators and optional lowercase formatting. Pass any raw string to get back the original text and its normalized slug with accents stripped, Cyrillic and Greek transliterated to Latin (Ukrainian by its official national scheme, so Київ becomes kyiv), and spaces replaced."
 keywords = ["slug", "slugify", "url slug", "seo slug", "url friendly"]
 readme = "README.md"
 requires-python = ">=3.9"
