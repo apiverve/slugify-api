@@ -1,6 +1,6 @@
 # Slugify API
 
-Slugify converts text into clean, URL-friendly slugs with custom separators and optional lowercase formatting. Pass any raw string to get back the original text and its normalized slug with accents stripped and spaces replaced.
+Slugify converts text into clean, URL-friendly slugs with custom separators and optional lowercase formatting. Pass any raw string to get back the original text and its normalized slug with accents stripped, Cyrillic and Greek transliterated to Latin (Ukrainian by its official national scheme, so Київ becomes kyiv), and spaces replaced.
 
 [![npm version](https://img.shields.io/npm/v/@apiverve/slugify.svg)](https://www.npmjs.com/package/@apiverve/slugify)
 
@@ -129,7 +129,8 @@ async function makeRequest() {
     "slug": "hello-world-this-is-a-test-example",
     "separator": "-",
     "lowercase": true,
-    "length": 34
+    "length": 34,
+    "warning": null
   }
 }
 ```

@@ -30,7 +30,7 @@ class slugifyWrapper {
         this.baseURL = 'https://api.apiverve.com/v1/slugify';
 
         // Validation rules for parameters (generated from schema)
-        this.validationRules = {"text":{"type":"string","required":true},"separator":{"type":"string","required":false,"default":"-"},"lowercase":{"type":"boolean","required":false,"default":true}};
+        this.validationRules = {"text":{"type":"string","required":true},"separator":{"type":"string","required":false,"default":"-"},"lowercase":{"type":"boolean","required":false,"default":true},"lang":{"type":"string","required":false}};
     }
 
     /**

@@ -30,6 +30,7 @@ declare module '@apiverve/slugify' {
       separator: null | string;
       lowercase: boolean | null;
       length:    number | null;
+      warning:   null;
   }
 
   export default class slugifyWrapper {
