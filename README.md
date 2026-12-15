@@ -1,6 +1,6 @@
 # [Slugify API](https://apiverve.com/marketplace/slugify?utm_source&#x3D;github&amp;utm_medium&#x3D;referral&amp;utm_content&#x3D;readme)
 
-Slugify converts text into clean, URL-friendly slugs with custom separators and optional lowercase formatting. Pass any raw string to get back the original text and its normalized slug with accents stripped and spaces replaced.
+Slugify converts text into clean, URL-friendly slugs with custom separators and optional lowercase formatting. Pass any raw string to get back the original text and its normalized slug with accents stripped, Cyrillic and Greek transliterated to Latin (Ukrainian by its official national scheme, so Київ becomes kyiv), and spaces replaced.
 
 The Slugify API provides a simple, reliable way to integrate slugify functionality into your applications. Built for developers who need production-ready slugify capabilities without the complexity of building from scratch.
 
@@ -225,7 +225,8 @@ A real response from the Slugify API:
     "slug": "hello-world-this-is-a-test-example",
     "separator": "-",
     "lowercase": true,
-    "length": 34
+    "length": 34,
+    "warning": null
   }
 }
 ```

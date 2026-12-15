@@ -4,8 +4,9 @@ info:
   description: >-
     Slugify converts text into clean, URL-friendly slugs with custom separators
     and optional lowercase formatting. Pass any raw string to get back the
-    original text and its normalized slug with accents stripped and spaces
-    replaced.
+    original text and its normalized slug with accents stripped, Cyrillic and
+    Greek transliterated to Latin (Ukrainian by its official national scheme, so
+    Київ becomes kyiv), and spaces replaced.
   termsOfService: https://apiverve.com/terms/
   contact:
     name: APIVerve Support
@@ -50,6 +51,7 @@ paths:
                   separator: '-'
                   lowercase: true
                   length: 34
+                  warning: null
         '401':
           description: Your request was not authorized, or your API Key was invalid
         '404':
@@ -72,6 +74,13 @@ paths:
                 lowercase:
                   type: boolean
                   description: 'Convert to lowercase (default: true)'
+                lang:
+                  type: string
+                  description: >-
+                    Language of Cyrillic text: uk applies the Ukrainian national
+                    transliteration (Щастя -> shchastia), ru keeps the
+                    Russian-style scheme. When left out, Ukrainian is detected
+                    from the letters і, ї, є and ґ
               required:
                 - text
 components:
